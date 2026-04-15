@@ -1,0 +1,1 @@
+{"root":["../generated/index.ts","../generated/core/ApiError.ts","../generated/core/ApiRequestOptions.ts","../generated/core/ApiResult.ts","../generated/core/CancelablePromise.ts","../generated/core/OpenAPI.ts","../generated/core/request.ts","../generated/services/DefaultService.ts","../src/index.ts"],"errors":true,"version":"6.0.2"}
